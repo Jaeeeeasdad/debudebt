@@ -16,7 +16,7 @@ const letters = [
   ["Mistakes", "You’ll make some, and that’s fine. They’re only part of learning who you are."],
   ["My wish", "I wish you good health, a peaceful mind and a life that feels like your own."],
   ["A promise", "Whenever you need someone to listen, you can count on me."],
-  ["Thank you", "Thank you for being you. My life is sweeter because you’re in it."],
+  ["Thank you", "Thank you for being you. life is better because you’re in it."],
   ["Happy debut", "Shine tonight and always, Melinna. Happy 18th birthday!<br><br>From,<br>Jae"]
 ];
 
