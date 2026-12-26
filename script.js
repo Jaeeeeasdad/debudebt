@@ -77,6 +77,9 @@ go(0);
 const song = document.getElementById("song");
 const play = document.getElementById("play");
 const status = document.getElementById("status");
+const defaultSong = "./Bruno Mars - Just The Way You Are (Lyrics).mp3";
+
+song.src = defaultSong;
 
 function start() {
   if (!song.src) {
@@ -84,7 +87,7 @@ function start() {
     return;
   }
   song.play().catch(() => {
-    status.textContent = "Tap “Choose a song” to add one.";
+    status.textContent = "Tap “Play song” to start the music.";
   });
 }
 play.onclick = () => (song.paused ? start() : song.pause());
@@ -97,6 +100,15 @@ document.getElementById("file").onchange = e => {
   song.src = URL.createObjectURL(file);
   start();
 };
+
+const startOnFirstInteraction = event => {
+  if (event.target.closest("#play, #file")) return;
+  if (song.paused) start();
+  document.removeEventListener("pointerdown", startOnFirstInteraction);
+  document.removeEventListener("keydown", startOnFirstInteraction);
+};
+document.addEventListener("pointerdown", startOnFirstInteraction);
+document.addEventListener("keydown", startOnFirstInteraction);
 
 // Falling petals
 for (let i = 0; i < 12; i++) {
