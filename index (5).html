@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Melinna’s 18th, a letter from Jae</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div id="book" aria-live="polite"></div>
+
+    <nav>
+      <button id="prev">Back</button>
+      <span id="count"></span>
+      <button id="next">Open</button>
+    </nav>
+
+    <div class="music">
+      <button id="play">Play song</button>
+      <label class="pick">Choose a song
+        <input type="file" id="file" accept="audio/*">
+      </label>
+      <p id="status"></p>
+    </div>
+  </main>
+
+  <!-- Put your song in the same folder and name it song.mp3 -->
+  <audio id="song" src="song.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
