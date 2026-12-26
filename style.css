@@ -12,7 +12,7 @@ body {
   display: grid;
   place-items: center;
   padding: 20px;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
   color: var(--berry);
   background: radial-gradient(circle at 50% 30%, var(--blush), var(--petal));
   overflow-x: hidden;
@@ -52,7 +52,7 @@ main { width: min(380px, 100%); text-align: center; }
 }
 .cover { background: linear-gradient(160deg, #fbc2d6, #f48fb4); }
 
-h1, h2 { font-family: "Parisienne", cursive; font-weight: 400; color: var(--berry); }
+h1, h2 { font-family: "Brush Script MT", "Segoe Script", cursive; font-weight: 400; color: var(--berry); }
 h1 { font-size: 3.6rem; line-height: 1.1; }
 h2 { font-size: 2.2rem; line-height: 1.2; }
 .page p { font-size: 1.35rem; line-height: 1.5; }
@@ -67,7 +67,7 @@ h2 { font-size: 2.2rem; line-height: 1.2; }
 nav, .music { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-top: 16px; }
 nav span { min-width: 80px; font-size: 1.1rem; }
 button, .pick {
-  font: 700 1.05rem "Cormorant Garamond", serif;
+  font: 700 1.05rem Georgia, "Times New Roman", serif;
   color: #fff;
   background: var(--berry);
   border: 0;

@@ -79,8 +79,12 @@ const play = document.getElementById("play");
 const status = document.getElementById("status");
 
 function start() {
+  if (!song.src) {
+    status.textContent = "Choose a song to add one.";
+    return;
+  }
   song.play().catch(() => {
-    status.textContent = "No song yet. Tap “Choose a song” to add one.";
+    status.textContent = "Tap “Choose a song” to add one.";
   });
 }
 play.onclick = () => (song.paused ? start() : song.pause());
@@ -89,6 +93,7 @@ song.onpause = () => { play.textContent = "Play song"; };
 document.getElementById("file").onchange = e => {
   const file = e.target.files[0];
   if (!file) return;
+  if (song.src && song.src.startsWith("blob:")) URL.revokeObjectURL(song.src);
   song.src = URL.createObjectURL(file);
   start();
 };
