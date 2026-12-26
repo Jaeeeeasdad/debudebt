@@ -1,6 +1,6 @@
 // Edit the messages here: [title, message]
 const letters = [
-  ["My dear Melinna", "Happy 18th birthday! I made you this little book, one page for each year of you."],
+  ["Melinna", "Happy 18th birthday! I made you this little book, one page for each year of you."],
   ["Your debut", "Tonight you bloom in front of everyone who loves you. Enjoy every second of it."],
   ["Eighteen", "Eighteen candles, eighteen roses, and endless reasons to celebrate you."],
   ["Your smile", "Your smile makes an ordinary day feel lighter. Please keep wearing it."],
@@ -17,7 +17,7 @@ const letters = [
   ["My wish", "I wish you good health, a peaceful mind and a life that feels like your own."],
   ["A promise", "Whenever you need someone to listen, you can count on me."],
   ["Thank you", "Thank you for being you. My life is sweeter because you’re in it."],
-  ["Happy debut", "Shine tonight and always, Melinna. Happy 18th birthday!<br><br>With all my love,<br>Jae"]
+  ["Happy debut", "Shine tonight and always, Melinna. Happy 18th birthday!<br><br>From,<br>Jae"]
 ];
 
 function flower(cls, color) {
